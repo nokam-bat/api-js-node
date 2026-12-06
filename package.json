@@ -1,0 +1,26 @@
+{
+  "name": "api-js-node",
+  "version": "1.0.0",
+  "description": "créer et gérer des API en JavaScript avec Node.",
+  "homepage": "https://github.com/nokam-bat/api-js-node#readme",
+  "bugs": {
+    "url": "https://github.com/nokam-bat/api-js-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nokam-bat/api-js-node.git"
+  },
+  "author": "Noor",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" : "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
